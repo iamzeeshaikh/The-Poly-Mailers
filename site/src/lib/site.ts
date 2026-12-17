@@ -45,8 +45,8 @@ export const BRAND = {
    * of it, and never labeled as local to any market — no premises, branch or
    * local presence is implied anywhere on the site.
    */
-  phoneAltDisplay: '+44 7458 651107',
-  phoneAltHref: 'tel:+447458651107',
+  phoneAltDisplay: '+44 7578 382054',
+  phoneAltHref: 'tel:+447578382054',
   // Same number as the phone line above. It sat on the old company number for
   // a few hours on 2026-09-02, because +1 503-461-4788 had no WhatsApp
   // registered against it and the button told every customer so. It was
