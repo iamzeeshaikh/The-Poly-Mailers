@@ -678,7 +678,7 @@ export const policyPages: readonly ContentPage[] = [
         kind: 'linked-prose',
         heading: 'Who to contact',
         before:
-          'Email info@thepolymailers.com, call +1 503-461-4788 or +44 7458 651107, or send photos on WhatsApp to +1 503-461-4788. Every number reaches the same team. For what can still change before and after a proof is approved, see the ',
+          'Email info@thepolymailers.com, call +1 503-461-4788 or +44 7578 382054, or send photos on WhatsApp to +1 503-461-4788. Every number reaches the same team. For what can still change before and after a proof is approved, see the ',
         link: { href: '/custom-order-policy/', anchor: 'custom order policy for made-to-order runs' },
         after: '.',
       },
